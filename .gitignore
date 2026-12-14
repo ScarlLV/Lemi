@@ -1,0 +1,11 @@
+# personal data: designs, client names and contacts, backups
+data/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.zip
